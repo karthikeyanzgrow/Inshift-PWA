@@ -1,0 +1,18 @@
+{
+  "name": "Inshift Insurance",
+  "short_name": "Inshift",
+  "description": "Insurance made simpler for life in the UAE.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#f7f8fa",
+  "theme_color": "#203b70",
+  "icons": [
+    {
+      "src": "/assets/app-icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
